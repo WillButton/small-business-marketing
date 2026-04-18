@@ -29,9 +29,9 @@ Open the Claude desktop app, go to **Cowork → Customize → + → Upload plugi
 
 Open Cowork and pick this folder as your workspace. Then paste this into Claude:
 
-> I just set up the Claude for Small Business folder. Read START-HERE.md and walk me through the setup. Start with Step 2 — I already installed the plugin.
+> I just set up the Claude for Small Business folder. Read START-HERE.md and walk me through the setup.
 
-Claude will read the setup guide and walk you through filling in the notes about your business, your customers, and what you have going on. Budget about 30–60 minutes the first time. After that, you're done setting up.
+Claude will first check whether the marketing plugin is installed. If it isn't, Claude will walk you through installing it before anything else — don't worry about getting Step 2 above perfect. Then it'll guide you through filling in the notes about your business, your customers, and what you have going on. Budget about 30–60 minutes the first time. After that, you're done setting up.
 
 ## What You Get
 

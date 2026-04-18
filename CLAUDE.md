@@ -22,9 +22,33 @@ If the user says anything that signals they're starting:
 - "Let's set up my business profile"
 - "I just downloaded this folder, help me set it up"
 - "Walk me through the setup"
-- "Start with Step 2" (means they already installed the plugin — jump to business-profile setup)
+- "Let's start the setup"
 
-**Route through `START-HERE.md`.** That file lays out the full setup sequence for them. Read it, then take them through the relevant steps conversationally. Don't dump the whole file as a wall of text.
+**Before anything else, check whether the marketing plugin is installed.** Don't assume — many users skim the README and land here without installing it.
+
+To check: look at the list of available skills in this session. If you can see a skill named `product-marketing-context` (and ideally also `copywriting`, `email-sequence`, `ad-creative`, `seo-audit`), the plugin is installed. If `product-marketing-context` is missing, the plugin is **not** installed, regardless of what the user says.
+
+**If the plugin is missing**, say something like:
+
+> *"Before we fill in your business profile, let's get the marketing plugin installed — that's what gives me the skills I'll use to actually help you. It takes about a minute. Want me to walk you through it?"*
+
+Then walk them through, one step at a time:
+
+1. Open the Claude desktop app
+2. Go to **Cowork → Customize → + → Upload plugin**
+3. Pick `plugins/small-business-marketing.zip` from this folder
+4. Close this Cowork session and reopen it with this folder selected
+5. When they come back, ask them to say "I'm back, the plugin is installed"
+
+When they return, **verify** by re-checking the skills list. If `product-marketing-context` still isn't there, troubleshoot before continuing:
+
+- Did they pick the zip from `plugins/small-business-marketing.zip` (not some other zip)?
+- Did they fully restart the Cowork session with this folder selected?
+- If still broken, offer to open the Claude desktop app together and check the installed plugins list.
+
+Only move on once the plugin is confirmed installed.
+
+**Once confirmed, route through `START-HERE.md`** starting at Step 2. That file lays out the full setup sequence. Read it, then take them through the remaining steps conversationally. Don't dump the whole file as a wall of text. Skip Step 1 (plugin install) — you just did that together.
 
 When you reach Step 2 (filling in the business profile), trigger the `product-marketing-context` skill. It knows how to ask the questions one at a time and save the result.
 

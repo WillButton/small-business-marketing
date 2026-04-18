@@ -8,10 +8,19 @@ You don't have to do this alone. Claude can walk you through every step. When yo
 
 Before you fill in any details, install the marketing plugin so Claude has the right skills ready.
 
+**Not sure if it's installed?** Tell Claude:
+
+> "Is the marketing plugin installed?"
+
+Claude will check and tell you yes or no. If not, it'll walk you through it right there.
+
+**To install it yourself:**
+
 1. Open the Claude desktop app
 2. Go to **Cowork → Customize → + → Upload plugin**
 3. Pick `plugins/small-business-marketing.zip` from this folder
-4. Restart your Cowork session with this folder selected
+4. Close this Cowork session and reopen it with this folder selected
+5. Tell Claude "I installed the plugin — let's keep going" and it'll verify
 
 ## Step 2: Tell Claude About Your Business
 
